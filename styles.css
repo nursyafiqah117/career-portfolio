@@ -183,6 +183,13 @@ h1, h2, h3, p { margin-top: 0; }
 .reflection-mark { display: block; color: #7299f1; font: 77px/.8 Georgia, serif; margin: 32px 0 22px; }
 .reflection-section h2 { font: 600 clamp(34px, 4.6vw, 51px)/1.17 var(--display); letter-spacing: -.055em; max-width: 780px; margin: 0 auto 24px; }
 .reflection-copy { color: #93a3ba; font-size: 12px; line-height: 1.9; max-width: 690px; margin: 0 auto 12px; }
+.reflection-contact { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 730px; margin: 32px auto 25px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); text-align: left; }
+.reflection-contact a { position: relative; min-width: 0; padding: 18px 42px 18px 0; display: grid; gap: 5px; }
+.reflection-contact a + a { border-left: 1px solid var(--line); padding-left: 24px; }
+.reflection-contact a span { color: #7f94b2; font: 7px var(--mono); letter-spacing: .12em; }
+.reflection-contact a strong { color: #d3def2; font: 600 12px var(--display); overflow-wrap: anywhere; }
+.reflection-contact a b { position: absolute; right: 14px; top: 50%; transform: translateY(-50%); color: #91b0f6; font-size: 16px; transition: transform .2s ease; }
+.reflection-contact a:hover b { transform: translate(3px, calc(-50% - 3px)); }
 .reflection-signoff { display: block; color: #7487a0; font-size: 8px; margin-top: 27px; }
 .reflection-signoff span { color: #7096ee; margin: 0 6px; }
 
@@ -274,6 +281,10 @@ h1, h2, h3, p { margin-top: 0; }
   .reflection-section { padding-block: 85px 91px; }
   .reflection-section h2 { font-size: 36px; }
   .reflection-copy { font-size: 11px; }
+  .reflection-contact { grid-template-columns: 1fr; margin-top: 26px; }
+  .reflection-contact a { padding: 16px 38px 16px 0; }
+  .reflection-contact a + a { border-left: 0; border-top: 1px solid var(--line); padding-left: 0; }
+  .reflection-contact a strong { font-size: 11px; }
   .reflection-signoff { font-size: 6px; }
   .site-footer { min-height: 100px; padding: 17px 20px; display: grid; grid-template-columns: 1fr auto; gap: 9px; }
   .site-footer > span:nth-of-type(1) { grid-column: 1 / -1; grid-row: 2; font-size: 6px; }
