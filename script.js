@@ -1,6 +1,7 @@
 const progressBar = document.querySelector(".scroll-progress span");
 const menuButton = document.querySelector(".menu-toggle");
 const navigation = document.querySelector(".site-nav");
+const header = document.querySelector(".site-header");
 
 const updateProgress = () => {
   const scrollable = document.documentElement.scrollHeight - window.innerHeight;
@@ -11,6 +12,13 @@ const updateProgress = () => {
 window.addEventListener("scroll", updateProgress, { passive: true });
 window.addEventListener("resize", updateProgress);
 updateProgress();
+
+const updateHeader = () => {
+  header.classList.toggle("is-scrolled", window.scrollY > 24);
+};
+
+window.addEventListener("scroll", updateHeader, { passive: true });
+updateHeader();
 
 menuButton.addEventListener("click", () => {
   const isExpanded = menuButton.getAttribute("aria-expanded") === "true";
