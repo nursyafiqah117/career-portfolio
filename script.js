@@ -20,6 +20,11 @@ const updateHeader = () => {
 window.addEventListener("scroll", updateHeader, { passive: true });
 updateHeader();
 
+const printResumeButton = document.querySelector("#print-resume");
+if (printResumeButton) {
+  printResumeButton.addEventListener("click", () => window.print());
+}
+
 menuButton.addEventListener("click", () => {
   const isExpanded = menuButton.getAttribute("aria-expanded") === "true";
   menuButton.setAttribute("aria-expanded", String(!isExpanded));
